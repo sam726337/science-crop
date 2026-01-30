@@ -159,15 +159,15 @@ function App() {
                 <div className="space-y-6">
                   <div className="flex items-center">
                     <Phone className="h-6 w-6 text-primary-400 mr-4" />
-                    <span>+1 (555) 123-4567</span>
+                    <span>+91 9826905008</span>
                   </div>
                   <div className="flex items-center">
                     <Mail className="h-6 w-6 text-primary-400 mr-4" />
-                    <span>contact@cropscience.com</span>
+                    <span>sameermansurisam@gmail.com</span>
                   </div>
                   <div className="flex items-center">
                     <MapPin className="h-6 w-6 text-primary-400 mr-4" />
-                    <span>123 AgriTech Valley, CA 94043</span>
+                    <span>Nalkheda district Agar Malwa</span>
                   </div>
                 </div>
               </div>
